@@ -45,7 +45,7 @@ const SermonInfographic = () => {
             "Edificando o lar sobre a Rocha Eterna"
           </p>
           <div className="inline-block px-6 py-3 border-2 border-stone-700 rounded-full text-stone-400 text-sm md:text-lg lg:text-xl uppercase tracking-widest font-bold">
-            11ª IEQ - Culto da Família
+            IEQ Templo Gospel - Especial Namorados
           </div>
         </div>
       )
